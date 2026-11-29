@@ -241,5 +241,7 @@ Staff: fits and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
